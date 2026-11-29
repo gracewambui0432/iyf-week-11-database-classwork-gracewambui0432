@@ -1,0 +1,27 @@
+{
+  "name": "week-11-database-classwork",
+  "version": "1.0.0",
+  "description": "I would choose SQL when data must never be bad, even if someone bypasses the app.\r In this exercise, NOT NULL in SQLite blocked a post with no title, while the raw\r MongoDB store accepted it. For linked data like users and posts, that\r database-level guarantee and JOINs matter more than MongoDB's flexibility.",
+  "main": "lesson-21-exercise.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node lesson-22-exercise.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gracewambui0432/iyf-week-11-database-classwork-gracewambui0432.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gracewambui0432/iyf-week-11-database-classwork-gracewambui0432/issues"
+  },
+  "homepage": "https://github.com/gracewambui0432/iyf-week-11-database-classwork-gracewambui0432#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1"
+  }
+}
